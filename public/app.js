@@ -125,7 +125,7 @@
       ? 'What to try today:\n' + focus.map((e) => `${e.title}: ${e.advice}`).join('\n')
       : 'All tracked lifts are on track. Add a rep or 2.5 kg where it feels good.';
 
-    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Next Session//EN', 'CALSCALE:GREGORIAN'];
+    const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Spotter for Hevy//EN', 'CALSCALE:GREGORIAN'];
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     for (let i = 1; i <= 14; i++) {
@@ -137,7 +137,7 @@
       const to = new Date(from.getTime() + (data.summary.typicalMinutes || 60) * 60000);
       lines.push(
         'BEGIN:VEVENT',
-        `UID:${icsUtc(from)}-${i}@next-session`,
+        `UID:${icsUtc(from)}-${i}@spotter-for-hevy`,
         `DTSTAMP:${icsUtc(new Date())}`,
         `DTSTART:${icsLocal(from)}`,
         `DTEND:${icsLocal(to)}`,
@@ -152,7 +152,7 @@
 
   function downloadIcs() {
     const blob = new Blob([buildIcs(window.__data)], { type: 'text/calendar' });
-    const a = h('a', { href: URL.createObjectURL(blob), download: 'next-session-plan.ics' });
+    const a = h('a', { href: URL.createObjectURL(blob), download: 'spotter-plan.ics' });
     document.body.append(a);
     a.click();
     a.remove();

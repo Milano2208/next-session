@@ -1,5 +1,5 @@
 {
-  "name": "next-session",
+  "name": "spotter-for-hevy",
   "version": "1.0.0",
   "private": true,
   "description": "Insight for Hevy lifters: plateau detection, PR estimates and one concrete change for the next session.",

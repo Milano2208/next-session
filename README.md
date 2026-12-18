@@ -1,8 +1,8 @@
-# Next Session
+# Spotter for Hevy
 
 Insight for Hevy lifters, built for Hevy Labs (category: Insight).
 
-Next Session reads your Hevy workouts and tells you which lifts have stalled, which are on track, and gives one concrete change for each. It also flags a possible fatigue pattern and can export your next two weeks of sessions as a calendar file (.ics) that works with any calendar app.
+Spotter reads your Hevy workouts and tells you which lifts have stalled, which are on track, and gives one concrete change for each. It also flags a possible fatigue pattern and can export your next two weeks of sessions as a calendar file (.ics) that works with any calendar app.
 
 ## What it does
 

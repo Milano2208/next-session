@@ -71,3 +71,4 @@ footer { padding: 32px 20px 40px; }
 .chart svg { width: 100%; height: auto; display: block; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
 .notes { color: var(--muted); font-size: 14px; padding-left: 20px; }
 @media (max-width: 560px) { .lift { grid-template-columns: 1fr; } }
+.brand .for { font-weight: 400; color: var(--muted); font-size: 14px; }
