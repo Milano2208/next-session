@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy: Spotter for Hevy</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    main h2 { margin-top: 28px; }
+    main p, main li { max-width: 720px; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="/" style="text-decoration:none;color:inherit"><strong>Spotter</strong> <span style="color:var(--muted);font-size:14px">for Hevy</span></a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Privacy policy</h1>
+    <p class="small">Last updated: 18 December 2026</p>
+
+    <p>Spotter for Hevy is an unofficial project built on the Hevy API for Hevy Labs. It is not affiliated with Hevy. This page explains what the app does with your data.</p>
+
+    <h2>What we access</h2>
+    <p>When you click "Connect Hevy", you sign in on Hevy and give the app read-only access (the <code>read-workout</code> scope). The app then reads your workouts: dates, durations, exercises, and for each set the weight, reps, duration and distance. Your Hevy username is shown at the top of the page.</p>
+    <p>The Hevy API returns workout notes inside each workout. The app ignores them. It does not request photos or body measurements and never writes anything to your Hevy account.</p>
+
+    <h2>What we do with it</h2>
+    <p>Your workouts are fetched each time you open the app and analysed in memory on the server to estimate strength, detect plateaus and trends and prepare your calendar plan. The results are sent to your browser. No AI model is used and your data is not used to train any model.</p>
+
+    <h2>What we store</h2>
+    <p>We do not store your workouts or your results. There is no database. The only things kept are your Hevy access token and refresh token, in encrypted, HttpOnly cookies in your own browser, so you stay connected. The refresh token cookie lasts up to 30 days.</p>
+    <p>The app is hosted on Vercel. Like any host, Vercel records standard request information such as the page requested, time and IP address in its logs. We do not log your workout data.</p>
+
+    <h2>Sharing</h2>
+    <p>We do not sell or share your data, and the app has no analytics, advertising or third-party trackers. The only services involved are Hevy (to sign in and read your workouts) and Vercel (hosting).</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li>Click "Disconnect" in the app to delete the cookies from your browser.</li>
+      <li>You can also clear the cookies for this site in your browser at any time.</li>
+      <li>Without connecting, you can use the sample data mode, which uses no personal data.</li>
+    </ul>
+
+    <h2>Contact</h2>
+    <p>Questions or requests: open an issue at <a href="https://github.com/Milano2208/next-session/issues">github.com/Milano2208/next-session/issues</a>. The source code is public at <a href="https://github.com/Milano2208/next-session">github.com/Milano2208/next-session</a>, so you can check what the app does.</p>
+
+    <p class="small" style="margin-top:32px"><a href="/">Back to the app</a></p>
+  </main>
+
+  <footer class="wrap small">Unofficial project built on the Hevy API for Hevy Labs. Not affiliated with Hevy.</footer>
+</body>
+</html>
