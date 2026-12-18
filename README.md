@@ -15,7 +15,7 @@ Spotter reads your Hevy workouts and tells you which lifts have stalled, which a
 ## Privacy
 
 - Scopes: `read-workout` only.
-- Workout notes, photos and body measurements are never read or used.
+- The Hevy API returns notes inside each workout, but they are ignored and never stored. Photos and body measurements are not requested.
 - Nothing is stored on the server. Tokens live in encrypted, HttpOnly cookies in your own browser. "Disconnect" removes them.
 
 ## Run it
