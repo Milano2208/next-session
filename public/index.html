@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next Session: what to change in your next workout</title>
+  <meta name="description" content="Connect your Hevy account and see which lifts have stalled, which are on track, and one concrete change for your next session.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap bar">
+      <strong class="brand">Next Session</strong>
+      <span class="who" id="who" hidden></span>
+      <a class="link" id="logout" href="/api/logout" hidden>Disconnect</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="landing">
+      <h1>Know what to change in your next workout.</h1>
+      <p class="lead">Next Session reads your Hevy history and tells you which lifts have stalled, which are on track, and gives one concrete change for each. No guessing from a graph.</p>
+      <div class="actions">
+        <a class="btn primary" href="/api/login">Connect Hevy</a>
+        <button class="btn" id="demo" type="button">Try with sample data</button>
+      </div>
+      <p class="msg" id="error" role="alert" hidden></p>
+      <ul class="points">
+        <li><strong>Plateau detection</strong> per lift, based on your estimated one rep max.</li>
+        <li><strong>PR estimates</strong> only when the trend is clear enough to say anything.</li>
+        <li><strong>Fatigue signal</strong> when your volume rises while your lifts slip.</li>
+        <li><strong>Calendar file</strong> with your next two weeks of sessions and what to try in each.</li>
+      </ul>
+      <p class="small">Private by design: we only read your workouts (weights, reps, dates). Workout notes, photos and body measurements are never used, and nothing is stored on our server.</p>
+    </section>
+
+    <section id="loading" hidden><p class="lead" role="status">Reading your workouts...</p></section>
+
+    <section id="dash" hidden>
+      <div class="banner demo" id="demoBanner" hidden>You are looking at sample data. <a href="/api/login">Connect Hevy</a> to see your own.</div>
+      <h1>Your next session</h1>
+      <div class="cards" id="summary"></div>
+      <div class="banner warn" id="fatigue" hidden></div>
+
+      <div class="row-head">
+        <h2>Lift by lift</h2>
+        <button class="btn" id="ics" type="button">Plan my next 2 weeks (.ics)</button>
+      </div>
+      <div id="lifts"></div>
+      <p class="msg" id="empty" hidden>Not enough data yet. A lift needs at least 5 logged sessions with weight before it can be analysed.</p>
+
+      <h2>Working sets per week</h2>
+      <div id="chart" class="chart"></div>
+
+      <h2>How to read this</h2>
+      <ul class="notes" id="notes"></ul>
+    </section>
+  </main>
+
+  <footer class="wrap small">Unofficial project built on the Hevy API for Hevy Labs. Not affiliated with Hevy.</footer>
+  <script src="/app.js"></script>
+</body>
+</html>
